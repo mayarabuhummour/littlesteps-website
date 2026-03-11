@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    color: #222121;
+    background-image: url(../Images/signup\ \(2\).png);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    margin: 0; 
+}
+
+.container {
+    width: 400px;
+    padding: 30px;
+    background-color:   #f3f4f6; 
+    margin: 100px auto;
+    box-shadow: 0px 0px 10px 0px grey;
+}
+
+h1 {
+    
+    margin-bottom: 24px;
+    font-weight: bold;
+}
+
+.input-group {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    margin-bottom: 4px;
+    color: #333;
+    font-weight: bold;
+}
+
+input[type="text"], input[type="password"], input[type="email"] {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    color: #333;
+    background-color: #fff;
+}
+
+button {
+    background-color: #EE1C47;
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    font-weight: bold;
+}
+
+button:hover {
+    opacity: 0.8;
+}
